@@ -1,0 +1,13 @@
+Week 1 tool trace — gemini-3.1-flash-lite-preview and Tavily where applicable
+
+03-career-research / Frontend role → HTTP 200
+{"tool":"search_web","status":"ok"}
+
+03-career-research / Backend role → HTTP 200
+{"tool":"search_web","status":"ok"}
+
+03-career-research / Beginner with no skills → HTTP 200
+{"tool":"search_web","status":"ok"}
+
+03-career-research / Different market → HTTP 200
+{"tool":"search_web","status":"ok"}

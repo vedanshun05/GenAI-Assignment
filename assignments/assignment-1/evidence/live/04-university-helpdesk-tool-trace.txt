@@ -1,0 +1,20 @@
+Week 1 tool trace — gemini-3.1-flash-lite and Tavily where applicable
+
+04-university-helpdesk / Library hours → HTTP 200
+{"tool":"get_university_information","status":"ok"}
+
+04-university-helpdesk / Fee deadline → HTTP 200
+{"tool":"get_university_information","status":"ok"}
+
+04-university-helpdesk / Attendance threshold → HTTP 200
+{"tool":"get_university_information","status":"ok"}
+
+04-university-helpdesk / Two policy topics → HTTP 200
+{"tool":"get_university_information","status":"ok"}
+{"tool":"get_university_information","status":"ok"}
+
+04-university-helpdesk / Missing policy → HTTP 200
+{"tool":"get_university_information","status":"not_found"}
+
+04-university-helpdesk / Scholarship eligibility → HTTP 200
+{"tool":"get_university_information","status":"ok"}

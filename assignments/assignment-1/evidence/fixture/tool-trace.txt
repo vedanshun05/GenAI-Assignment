@@ -1,0 +1,75 @@
+Week 1 tool trace — fixture providers
+
+03-career-research / Frontend role → HTTP 200
+{"tool":"search_web","status":"ok"}
+
+03-career-research / Backend role → HTTP 200
+{"tool":"search_web","status":"ok"}
+
+03-career-research / Beginner with no skills → HTTP 200
+{"tool":"search_web","status":"ok"}
+
+03-career-research / Different market → HTTP 200
+{"tool":"search_web","status":"ok"}
+
+04-university-helpdesk / Library hours → HTTP 200
+{"tool":"get_university_information","status":"ok"}
+
+04-university-helpdesk / Fee deadline → HTTP 200
+{"tool":"get_university_information","status":"ok"}
+
+04-university-helpdesk / Attendance threshold → HTTP 200
+{"tool":"get_university_information","status":"ok"}
+
+04-university-helpdesk / Two policy topics → HTTP 200
+{"tool":"get_university_information","status":"ok"}
+{"tool":"get_university_information","status":"ok"}
+
+04-university-helpdesk / Missing policy → HTTP 200
+{"tool":"get_university_information","status":"not_found"}
+
+04-university-helpdesk / Scholarship eligibility → HTTP 200
+{"tool":"get_university_information","status":"ok"}
+
+05-expense-assistant / Total expenses → HTTP 200
+{"tool":"get_total_expenses","status":"ok"}
+
+05-expense-assistant / Food expenses → HTTP 200
+{"tool":"get_category_expenses","status":"ok"}
+
+05-expense-assistant / Highest category and remaining → HTTP 200
+{"tool":"get_expense_breakdown","status":"ok"}
+{"tool":"get_budget_status","status":"ok"}
+
+05-expense-assistant / Remaining budget → HTTP 200
+{"tool":"get_budget_status","status":"ok"}
+
+05-expense-assistant / Proposed purchase → HTTP 200
+{"tool":"get_budget_status","status":"ok"}
+
+05-expense-assistant / Budget suggestion → HTTP 200
+{"tool":"get_expense_breakdown","status":"ok"}
+
+05-expense-assistant / Unknown category → HTTP 200
+{"tool":"get_category_expenses","status":"not_found"}
+
+06-shopping-advisor / Store price → HTTP 200
+{"tool":"search_product","status":"ok"}
+
+06-shopping-advisor / Inclusive price cap → HTTP 200
+{"tool":"filter_products","status":"ok"}
+
+06-shopping-advisor / Out of stock → HTTP 200
+{"tool":"check_stock","status":"ok"}
+
+06-shopping-advisor / Budget and minimum RAM → HTTP 200
+{"tool":"filter_products","status":"ok"}
+
+06-shopping-advisor / Store versus online → HTTP 200
+{"tool":"search_product","status":"ok"}
+{"tool":"search_web","status":"ok"}
+
+06-shopping-advisor / Laptop and accessories bundle → HTTP 200
+{"tool":"filter_products","status":"ok"}
+{"tool":"filter_products","status":"ok"}
+{"tool":"price_bundle","status":"ok"}

@@ -1,0 +1,28 @@
+Week 1 tool trace — gemini-3-flash-preview and Tavily where applicable
+
+06-shopping-advisor / Store price → HTTP 200
+{"tool":"search_product","status":"ok"}
+
+06-shopping-advisor / Inclusive price cap → HTTP 200
+{"tool":"filter_products","status":"ok"}
+
+06-shopping-advisor / Out of stock → HTTP 200
+{"tool":"search_product","status":"ok"}
+
+06-shopping-advisor / Budget and minimum RAM → HTTP 200
+{"tool":"filter_products","status":"ok"}
+{"tool":"search_product","status":"ok"}
+
+06-shopping-advisor / Store versus online → HTTP 200
+{"tool":"filter_products","status":"ok"}
+{"tool":"search_web","status":"ok"}
+
+06-shopping-advisor / Laptop and accessories bundle → HTTP 200
+{"tool":"filter_products","status":"ok"}
+{"tool":"filter_products","status":"ok"}
+{"tool":"price_bundle","status":"ok"}
+{"tool":"price_bundle","status":"ok"}
+{"tool":"search_product","status":"ok"}
+{"tool":"search_product","status":"ok"}
+{"tool":"search_product","status":"ok"}
+{"tool":"search_product","status":"ok"}

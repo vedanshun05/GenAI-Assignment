@@ -1,0 +1,4 @@
+Week 1 tool trace — gemini-3.1-flash-lite-preview and Tavily where applicable
+
+04-university-helpdesk / Scholarship eligibility → HTTP 200
+{"tool":"get_university_information","status":"ok"}

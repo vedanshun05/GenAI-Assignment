@@ -1,0 +1,27 @@
+Week 1 tool trace — gemini-4-hydrogen and Tavily where applicable
+
+05-expense-assistant / Total expenses → HTTP 200
+{"tool":"get_total_expenses","status":"ok"}
+
+05-expense-assistant / Food expenses → HTTP 200
+{"tool":"get_category_expenses","status":"ok"}
+{"tool":"get_expense_breakdown","status":"ok"}
+
+05-expense-assistant / Highest category and remaining → HTTP 200
+{"tool":"get_expense_breakdown","status":"ok"}
+{"tool":"get_budget_status","status":"ok"}
+
+05-expense-assistant / Remaining budget → HTTP 200
+{"tool":"get_budget_status","status":"ok"}
+
+05-expense-assistant / Proposed purchase → HTTP 200
+{"tool":"get_budget_status","status":"ok"}
+{"tool":"get_expense_breakdown","status":"ok"}
+
+05-expense-assistant / Budget suggestion → HTTP 502
+{"tool":"get_expense_breakdown","status":"ok"}
+{"tool":"get_budget_status","status":"ok"}
+
+05-expense-assistant / Unknown category → HTTP 200
+{"tool":"get_category_expenses","status":"not_found"}
+{"tool":"get_expense_breakdown","status":"ok"}
