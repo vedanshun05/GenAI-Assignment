@@ -1,0 +1,66 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "preview": {
+    "goalId": "6b2fd6a0821d7a6e4a672afb",
+    "days": 5,
+    "availableHours": 7.5,
+    "goalVersion": "2026-12-26T15:00:48.953Z",
+    "generatedPlan": "Day 1: React Hooks (Learning: 45m, Hands-on: 30m, Revision: 15m)\nDay 2: React Routing (Learning: 45m, Hands-on: 30m, Revision: 15m)\nDay 3: Redux Basics (Learning: 45m, Hands-on: 30m, Revision: 15m)\nDay 4: Redux Integration & Thunks (Learning: 45m, Hands-on: 30m, Revision: 15m)\nDay 5: Full Integration Project (Learning: 30m, Hands-on: 45m, Revision: 15m)\n\nSelf-Assessment:\n- Did I build working components with Hooks? Yes/No\n- Can I set up multi-page routing? Yes/No\n- Do I understand Redux state management? Yes/No"
+  },
+  "beforeConfirm": 0,
+  "plan": {
+    "goalId": "6b2fd6a0821d7a6e4a672afb",
+    "title": "React",
+    "generatedPlan": "Day 1: React Hooks (Learning: 45m, Hands-on: 30m, Revision: 15m)\nDay 2: React Routing (Learning: 45m, Hands-on: 30m, Revision: 15m)\nDay 3: Redux Basics (Learning: 45m, Hands-on: 30m, Revision: 15m)\nDay 4: Redux Integration & Thunks (Learning: 45m, Hands-on: 30m, Revision: 15m)\nDay 5: Full Integration Project (Learning: 30m, Hands-on: 45m, Revision: 15m)\n\nSelf-Assessment:\n- Did I build working components with Hooks? Yes/No\n- Can I set up multi-page routing? Yes/No\n- Do I understand Redux state management? Yes/No",
+    "source": "ai",
+    "_id": "6b2fd6a8821d7a6e4a672b0d",
+    "tasks": [],
+    "createdAt": "2026-12-26T15:00:56.274Z",
+    "updatedAt": "2026-12-26T15:00:56.274Z",
+    "__v": 0
+  },
+  "set": {
+    "profileId": "6b2fd6a0821d7a6e4a672afe",
+    "questionsText": "1. Explain how closures work in JavaScript and provide a common use case for them in a React application.\n2. What is the difference between controlled and uncontrolled components in React, and when would you choose one over the other?\n3. How does the React reconciliation algorithm (virtual DOM diffing) work, and why are keys important in lists?\n4. Describe how the Intersection Observer API works and how you might use it to implement infinite scrolling in a React component.\n5. What are React custom hooks, and what rules must you follow when writing and calling them?",
+    "_id": "6b2fd6a9821d7a6e4a672b10",
+    "createdAt": "2026-12-26T15:00:57.751Z",
+    "updatedAt": "2026-12-26T15:00:57.751Z",
+    "__v": 0
+  },
+  "review": {
+    "profileId": "6b2fd6a0821d7a6e4a672afe",
+    "question": "Explain a JavaScript closure.",
+    "answer": "A function keeps access to variables from its lexical scope after the outer function returns.",
+    "feedback": "**Evaluation:**\nThe technical answer is correct, concise, and accurately defines a closure using precise terminology (\"lexical scope\"). For an intermediate Frontend Developer, it demonstrates a solid fundamental understanding. \n\n**Missing Concepts:**\nIt misses the practical application in React/browser APIs (such as data privacy, state preservation in hooks like `useState`, or handling asynchronous callbacks).\n\n**Concrete Improvement:**\nAdd a brief context of usage: \"This is commonly used in React for state management or creating private variables.\"",
+    "_id": "6b2fd6ab821d7a6e4a672b13",
+    "createdAt": "2026-12-26T15:00:59.204Z",
+    "updatedAt": "2026-12-26T15:00:59.204Z",
+    "__v": 0
+  },
+  "submission": {
+    "_id": "6b2fd6a0821d7a6e4a672b05",
+    "rubricId": "6b2fd6a0821d7a6e4a672b03",
+    "projectName": "Task board",
+    "summary": "The route checks the title before creating a task.",
+    "codeExcerpt": "if (!req.body.title?.trim()) return res.sendStatus(400);\nres.status(201).json(await Task.create({title: req.body.title}));",
+    "status": "pending",
+    "createdAt": "2026-12-26T15:00:48.968Z",
+    "updatedAt": "2026-12-26T15:00:48.968Z",
+    "__v": 0
+  },
+  "draft": {
+    "submissionId": "6b2fd6a0821d7a6e4a672b05",
+    "draftFeedback": "Observation: The code snippet uses `Task.create` and returns a 201 status with the new task JSON upon success.\nMissing Evidence: There is no evidence of how the model is defined or implemented.\nImprovement: Ensure the database persistence logic is isolated in a separate model or service file.\n\nObservation: The code checks `!req.body.title?.trim()` and returns a 400 status for missing or blank titles.\nMissing Evidence: There is no validation middleware or explicit error message returned to the client.\nImprovement: Return a JSON error message alongside the 400 status to inform the client why the request failed.\n\nObservation: The code uses meaningful status codes (400 for bad requests, 201 for successful creation).\nMissing Evidence: There is no `try/catch` block or error-handling middleware to catch database persistence failures.\nImprovement: Wrap the database call in a `try/catch` block and return a 500 status code for unexpected server errors.\n\nObservation: The provided code excerpt only shows the route handler logic.\nMissing Evidence: There is no evidence that routing and persistence logic are separated into distinct files.\nImprovement: Move the `Task.create` call into a separate data access layer or controller function.",
+    "status": "draft",
+    "_id": "6b2fd6bc821d7a6e4a672b17",
+    "createdAt": "2026-12-26T15:01:16.387Z",
+    "updatedAt": "2026-12-26T15:01:16.387Z",
+    "__v": 0
+  },
+  "counts": {
+    "plans": 1,
+    "sets": 1,
+    "feedback": 1,
+    "drafts": 1
+  }
+}
