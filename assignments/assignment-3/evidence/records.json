@@ -1,0 +1,74 @@
+{
+  "conversations": [
+    {
+      "_id": "A",
+      "__v": 0,
+      "createdAt": "2026-12-26T15:09:50.402Z",
+      "title": "I prefer JavaScript",
+      "updatedAt": "2026-12-26T15:09:50.437Z"
+    },
+    {
+      "_id": "B",
+      "__v": 0,
+      "createdAt": "2026-12-26T15:09:50.431Z",
+      "title": "I prefer Python",
+      "updatedAt": "2026-12-26T15:09:50.431Z"
+    }
+  ],
+  "messages": [
+    {
+      "_id": "6b2fd8becaaea966ce083885",
+      "conversationId": "A",
+      "role": "user",
+      "content": "I prefer JavaScript",
+      "__v": 0,
+      "createdAt": "2026-12-26T15:09:50.410Z",
+      "updatedAt": "2026-12-26T15:09:50.410Z"
+    },
+    {
+      "_id": "6b2fd8becaaea966ce083886",
+      "conversationId": "A",
+      "role": "assistant",
+      "content": "JavaScript",
+      "__v": 0,
+      "createdAt": "2026-12-26T15:09:50.411Z",
+      "updatedAt": "2026-12-26T15:09:50.411Z"
+    },
+    {
+      "_id": "6b2fd8becaaea966ce08388c",
+      "conversationId": "B",
+      "role": "user",
+      "content": "I prefer Python",
+      "__v": 0,
+      "createdAt": "2026-12-26T15:09:50.432Z",
+      "updatedAt": "2026-12-26T15:09:50.432Z"
+    },
+    {
+      "_id": "6b2fd8becaaea966ce08388d",
+      "conversationId": "B",
+      "role": "assistant",
+      "content": "Python",
+      "__v": 0,
+      "createdAt": "2026-12-26T15:09:50.432Z",
+      "updatedAt": "2026-12-26T15:09:50.432Z"
+    },
+    {
+      "_id": "6b2fd8becaaea966ce083891",
+      "conversationId": "A",
+      "role": "user",
+      "content": "Which language?",
+      "__v": 0,
+      "createdAt": "2026-12-26T15:09:50.438Z",
+      "updatedAt": "2026-12-26T15:09:50.438Z"
+    },
+    {
+      "_id": "6b2fd8becaaea966ce083892",
+      "conversationId": "A",
+      "role": "assistant",
+      "content": "JavaScript",
+      "__v": 0,
+      "createdAt": "2026-12-26T15:09:50.439Z",
+      "updatedAt": "2026-12-26T15:09:50.439Z"
+    }
+  ]
+}

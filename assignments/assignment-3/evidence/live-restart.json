@@ -1,0 +1,63 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "beforeRestart": [
+    {
+      "conversationId": "lesson-A",
+      "prompt": "My preferred language is JavaScript. Acknowledge in one sentence."
+    },
+    {
+      "conversationId": "lesson-B",
+      "prompt": "My preferred language is Python. Acknowledge in one sentence."
+    }
+  ],
+  "afterRestart": {
+    "conversationId": "lesson-A",
+    "response": "JavaScript"
+  },
+  "list": [
+    {
+      "id": "lesson-A",
+      "title": "My preferred language is JavaScript. Acknowledge in one sentence.",
+      "updatedAt": "2026-12-26T15:06:30.766Z"
+    },
+    {
+      "id": "lesson-B",
+      "title": "My preferred language is Python. Acknowledge in one sentence.",
+      "updatedAt": "2026-12-26T15:06:27.621Z"
+    }
+  ],
+  "history": {
+    "conversationId": "lesson-A",
+    "messages": [
+      {
+        "role": "user",
+        "content": "My preferred language is JavaScript. Acknowledge in one sentence."
+      },
+      {
+        "role": "assistant",
+        "content": "Understood, I will use JavaScript for our examples and explanations."
+      },
+      {
+        "role": "user",
+        "content": "What is my preferred language? Reply with just the language."
+      },
+      {
+        "role": "assistant",
+        "content": "JavaScript"
+      }
+    ]
+  },
+  "other": {
+    "conversationId": "lesson-B",
+    "messages": [
+      {
+        "role": "user",
+        "content": "My preferred language is Python. Acknowledge in one sentence."
+      },
+      {
+        "role": "assistant",
+        "content": "Acknowledged, we will be using Python for our coding sessions."
+      }
+    ]
+  }
+}

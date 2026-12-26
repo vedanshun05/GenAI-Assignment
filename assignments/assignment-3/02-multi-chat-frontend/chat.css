@@ -1,0 +1,43 @@
+* { box-sizing: border-box }
+body { margin: 0; background: #f3f6f5; color: #162e34; font: 16px/1.55 system-ui, sans-serif }
+main { max-width: 1500px; margin: auto; display: grid; grid-template-columns: 285px minmax(0,1fr); height: 100dvh }
+aside, section { display: flex; flex-direction: column; min-height: 0 }
+aside { padding: 28px 22px; gap: 20px }
+h1 { margin: 0; font-size: 22px; letter-spacing: -.7px }
+h1 span, .symbol { font: bold 20px monospace; color: #087467 }
+aside h2 { margin: 12px 0 -10px; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #587174 }
+nav { overflow: auto; flex: 1 }
+button { font: 600 14px system-ui; color: #28524f; background: white; border: 1px solid #d9e3e1; border-radius: 10px; cursor: pointer; padding: 11px 15px; white-space: nowrap }
+nav button, strong { text-overflow: ellipsis; overflow: hidden; white-space: nowrap }
+nav button { text-align: left; display: block; width: 100%; background: none; border: 0; margin-bottom: 5px }
+button:hover:enabled, button[aria-current=true] { background: #d4eae4 }
+.primary { background: #096a5f; color: white; border-color: transparent }
+.primary:hover:enabled { background: #114f49 }
+button:disabled { opacity: .55; cursor: default }
+section { background: white; border-inline: 1px solid #e2ebe9 }
+header, form { display: flex; align-items: center; justify-content: space-between; gap: 16px }
+header { padding: 18px 5%; border-bottom: 1px solid #e2ebe9 }
+.thread { flex: 1; overflow: auto; padding: 24px 6% }
+.welcome { text-align: center; margin: 12vh auto 0 }
+.symbol { font-size: 32px }
+.welcome h2 { margin-bottom: 0; font-size: clamp(24px, 3vw, 36px); letter-spacing: -1px }
+.welcome p, small { color: #56706e }
+.welcome button { margin: 5px; white-space: normal }
+article { max-width: 740px; margin: 0 auto 24px; white-space: pre-wrap; overflow-wrap: anywhere }
+article b { font-size: 13px; color: #0a7469 }
+.user { background: #f2f6f6; border-radius: 14px; padding: 14px 20px }
+footer { width: min(90%,800px); margin: 0 auto 18px }
+form { padding: 14px; border: 1px solid #bbcecb; border-radius: 16px; box-shadow: 0 6px 20px #184d4210 }
+textarea { font: inherit; resize: vertical; min-height: 48px; flex: 1; min-width: 0; border: none }
+small { font-size: 12px; display: block; margin-top: 10px }
+[role=alert] { color: #a43924 }
+@media(max-width: 720px) {
+  main { grid-template-columns: 100%; grid-template-rows: auto minmax(0,1fr) }
+  aside { display: grid; grid-template-columns: 1fr auto; gap: 8px; padding: 12px }
+  aside h2 { display: none }
+  nav, aside small { grid-column: 1/-1; margin: 0 }
+  nav { display: flex; gap: 6px }
+  nav button { flex: none; width: auto; max-width: 180px; margin: 0 }
+  .welcome { margin-top: 1vh }
+  header { padding: 8px 14px }
+}

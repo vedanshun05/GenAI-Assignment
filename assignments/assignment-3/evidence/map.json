@@ -1,0 +1,245 @@
+{
+  "provider": "synthetic fixture",
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "prompt": "Hi"
+      },
+      "status": 400,
+      "body": {
+        "error": "Invalid conversation ID or prompt."
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "",
+        "prompt": "Hi"
+      },
+      "status": 400,
+      "body": {
+        "error": "Invalid conversation ID or prompt."
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "bad id",
+        "prompt": "Hi"
+      },
+      "status": 400,
+      "body": {
+        "error": "Invalid conversation ID or prompt."
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+        "prompt": "Hi"
+      },
+      "status": 400,
+      "body": {
+        "error": "Invalid conversation ID or prompt."
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "A",
+        "prompt": "  "
+      },
+      "status": 400,
+      "body": {
+        "error": "Invalid conversation ID or prompt."
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "A",
+        "prompt": "I prefer JavaScript"
+      },
+      "status": 200,
+      "body": {
+        "conversationId": "A",
+        "response": "JavaScript"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "B",
+        "prompt": "I prefer Python"
+      },
+      "status": 200,
+      "body": {
+        "conversationId": "B",
+        "response": "Python"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "A",
+        "prompt": "Which language?"
+      },
+      "status": 200,
+      "body": {
+        "conversationId": "A",
+        "response": "JavaScript"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "A",
+        "prompt": "Fail"
+      },
+      "status": 502,
+      "body": {
+        "error": "No usable model response. Please try again."
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "A",
+        "prompt": "Empty"
+      },
+      "status": 502,
+      "body": {
+        "error": "No usable model response. Please try again."
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "B",
+        "prompt": "Which language?"
+      },
+      "status": 200,
+      "body": {
+        "conversationId": "B",
+        "response": "Python"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "A",
+        "prompt": "Simplify"
+      },
+      "status": 200,
+      "body": {
+        "conversationId": "A",
+        "response": "JavaScript"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "A",
+        "prompt": "Which language?"
+      },
+      "status": 200,
+      "body": {
+        "conversationId": "A",
+        "response": "Which language?"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "B",
+        "prompt": "Python"
+      },
+      "status": 200,
+      "body": {
+        "conversationId": "B",
+        "response": "Python"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/tutor/conversations/A",
+      "status": 204,
+      "body": null
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "A",
+        "prompt": "Fresh start"
+      },
+      "status": 200,
+      "body": {
+        "conversationId": "A",
+        "response": "Which language?"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "B",
+        "prompt": "Remember?"
+      },
+      "status": 200,
+      "body": {
+        "conversationId": "B",
+        "response": "Python"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tutor/chat",
+      "data": {
+        "conversationId": "e7ab7613-3f9e-4686-a953-7531218fb8e8",
+        "prompt": "Concurrent"
+      },
+      "status": 409,
+      "body": {
+        "error": "This conversation is busy."
+      }
+    }
+  ],
+  "browserPosts": [
+    {
+      "conversationId": "e7ab7613-3f9e-4686-a953-7531218fb8e8",
+      "prompt": "JavaScript basics"
+    },
+    {
+      "conversationId": "e7ab7613-3f9e-4686-a953-7531218fb8e8",
+      "prompt": "Which language?"
+    },
+    {
+      "conversationId": "ffbc22e0-3d7d-4552-8517-1b77f37e4136",
+      "prompt": "Which language?"
+    },
+    {
+      "conversationId": "e7ab7613-3f9e-4686-a953-7531218fb8e8",
+      "prompt": "Wait"
+    },
+    {
+      "conversationId": "e7ab7613-3f9e-4686-a953-7531218fb8e8",
+      "prompt": "Fail"
+    }
+  ]
+}
